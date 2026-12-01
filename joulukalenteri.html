@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joulukalenteri</title>
+    <link rel="stylesheet" href="joulukalenteri.css"> <!-- Css luukkujen ulkonäköön -->
+    <!--Pikseli fontti-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<!--Jouluteema fontti-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- luukut -->
+<div class="jouluteema" id="kalenteri">
+    <div class="luukku" onclick="avaaLuukku(17)">17</div>
+    <div class="luukku" onclick="avaaLuukku(4)">4</div>
+    <div class="luukku" onclick="avaaLuukku(22)">22</div>
+    <div class="luukku" onclick="avaaLuukku(9)">9</div>
+    <div class="luukku" onclick="avaaLuukku(1)">1</div>
+    <div class="luukku" onclick="avaaLuukku(14)">14</div>
+    <div class="luukku" onclick="avaaLuukku(6)">6</div>
+    <div class="luukku" onclick="avaaLuukku(20)">20</div>
+    <div class="luukku" onclick="avaaLuukku(11)">11</div>
+    <div class="luukku" onclick="avaaLuukku(3)">3</div>
+    <div class="luukku" onclick="avaaLuukku(24)">24</div>
+    <div class="luukku" onclick="avaaLuukku(8)">8</div>
+    <div class="luukku" onclick="avaaLuukku(16)">16</div>
+    <div class="luukku" onclick="avaaLuukku(5)">5</div>
+    <div class="luukku" onclick="avaaLuukku(19)">19</div>
+    <div class="luukku" onclick="avaaLuukku(12)">12</div>
+    <div class="luukku" onclick="avaaLuukku(2)">2</div>
+    <div class="luukku" onclick="avaaLuukku(21)">21</div>
+    <div class="luukku" onclick="avaaLuukku(10)">10</div>
+    <div class="luukku" onclick="avaaLuukku(23)">23</div>
+    <div class="luukku" onclick="avaaLuukku(7)">7</div>
+    <div class="luukku" onclick="avaaLuukku(15)">15</div>
+    <div class="luukku" onclick="avaaLuukku(18)">18</div>
+    <div class="luukku" onclick="avaaLuukku(13)">13</div>
+
+<!-- pop-up virheelle -->
+<div id="virhePopup" class="popup">
+    <div class="popup-otsikko">
+        <span>Warning</span>
+        <button class="popup-ruksi" onclick="suljePopup('virhePopup')" aria-label="Sulje">×</button>
+    </div>
+    <p id="virheteksti"></p>
+    <button onclick="suljePopup('virhePopup')">OK</button>
+</div>
+
+<!-- teeman vaihtumisen popup -->
+<div id="teemaPopup" class="popup">
+    <div class="popup-otsikko">
+        <span>Warning</span>
+        <button class="popup-ruksi" onclick="vaihdaTeemaJaJatka('teemaPopup')" aria-label="Sulje">×</button>
+    </div>
+    <p>Joulukalenterin käyttöliittymä vaatii päivityksen. <br><br>Haluatko jatkaa?</p>
+    <button onclick="vaihdaTeemaJaJatka()">OK</button>
+</div>
+
+<!-- pop-up luukkua klikatessa -->
+<div id="luukkuPopup" class="popup">
+    <div class="popup-otsikko">
+        <span>Readme.txt</span>
+        <button class="popup-ruksi" onclick="jatkaKuvaan('luukkuPopup')" aria-label="Sulje">×</button>
+    </div>
+    <p id="popupTeksti"></p>
+    <button onclick="jatkaKuvaan()">OK</button>
+</div>
+
+<!-- luukun kuvan pop-up -->
+<div id="kuvaPopup" class="popup">
+    <div class="popup-otsikko">
+        <span>Picture.exe</span>
+        <button class="popup-ruksi" onclick="suljeKaikkiPopupit('kuvaPopup')" aria-label="Sulje">×</button>
+    </div>
+    <img id="luukunKuva" alt="Luukun sisältö">
+    <button onclick="suljeKaikkiPopupit('kuvaPopup')">OK</button>
+</div>
+
+
+
+
+
+
+<!-- toiminnallisuudet -->
+ <div id="msnpopup"></div>
+<div id="idiotPopupit"></div>
+<div id="errorPopupit"></div>
+<div id="wiivyory"></div>
+<div id="luukku15Kursori"></div>
+
+
+</div>
+
+<script src="joulukalenteri.js"></script> <!-- siirsin scriptin .js-tiedostoon :) -->
+
+
+<button id="testinappi" onclick="nollaaTeema()">↻ Nollaa kalenteri</button> <!-- testausta varten nollaus -->
+
+</body>
+</html>
